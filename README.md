@@ -45,4 +45,7 @@ This project is ideal for learning API integration, JSON parsing, and building u
      Just open index.html in your browser.
 
 
-     
+
+Manu Charan Reddy
+
+🔗 GitHub: https://github.com/manucharanreddy04 💼 LinkedIn: https://www.linkedin.com/in/manucharanreddy-kandimalla-64b473373/     
